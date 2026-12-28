@@ -1,0 +1,6 @@
+# One target per line: host or host:port. Everything after # is ignored.
+github.com
+www.google.com:443
+# Internal services look the same, for example:
+# vpn.contoso.local:443
+# mail.contoso.local:993
